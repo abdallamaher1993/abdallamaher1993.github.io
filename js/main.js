@@ -146,7 +146,8 @@
       var heroTarget = heroMap[lang] || heroMap.en;
       var heroPoster = 'assets/showreel-2026-tw-poster.jpg';
       if (heroVideo.getAttribute('src') !== heroTarget) {
-        var wasPlaying = !heroVideo.paused;
+        var initialLoad = !heroVideo.getAttribute('src');
+        var wasPlaying = initialLoad || !heroVideo.paused;
         heroVideo.setAttribute('poster', heroPoster);
         heroVideo.setAttribute('src', heroTarget);
         heroVideo.load();
@@ -224,6 +225,12 @@
     langBtns.forEach(function (btn) {
       btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
     });
+
+    if (window.location.pathname && window.location.pathname.indexOf('about') !== -1 && strings.about_page_title) {
+      document.title = strings.about_page_title;
+    } else if (heroVideo && strings.site_page_title) {
+      document.title = strings.site_page_title;
+    }
 
     syncHeroControlsText();
     syncDefaultHawkLanguage(lang);

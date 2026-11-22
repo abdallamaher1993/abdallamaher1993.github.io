@@ -238,11 +238,11 @@
       "pipeline_s5_detail_4": "Synchronized AR, EN & ZH-TW master deliveries",
       "work_title": "Selected Work",
       "work_subtitle": "Every film below is mastered at 1080p HD and -14 LUFS broadcast audio. Filter by sector or switch live audio languages.",
-      "filter_all": "All Works (17)",
+      "filter_all": "All Works (18)",
       "filter_realestate": "Real Estate & Commercials (5)",
       "filter_cinema": "Cinema & VFX (2)",
       "filter_docs": "Documentaries & Series (3)",
-      "filter_reels": "9:16 Vertical Reels (7)",
+      "filter_reels": "9:16 Vertical Reels (8)",
       "hawk_badge": "FLAGSHIP TRILINGUAL SERIES",
       "hawk_lang_label": "Live Audio Dub Switcher:",
       "hawk_lang_ar": "العربية (Original)",
@@ -372,7 +372,10 @@
       "work_hawk04zh_desc": "High-tension 34-second vertical cinema cut mastered with expressive Traditional Chinese dubbing, frame-accurate lip-sync, and cinematic sound design.",
       "work_hawk03zh_tag": "9:16 Historical Short · Mandarin Dub",
       "work_hawk03zh_title": "Hawk of Quraysh EP03 — Vertical Dramatic Hook (繁體中文配音)",
-      "work_hawk03zh_desc": "Fast-paced 9:16 historical drama teaser adapted for Mandarin-speaking audiences with locked 4K character continuity and -14 LUFS audio."
+      "work_hawk03zh_desc": "Fast-paced 9:16 historical drama teaser adapted for Mandarin-speaking audiences with locked 4K character continuity and -14 LUFS audio.",
+      "contact_line_btn": "Chat on LINE",
+      "site_page_title": "Abdalla Maher — AI Film Director & Multimodal Production Studio",
+      "about_page_title": "About, Experience & Services — Abdalla Maher (TSC Studio)"
     },
     "ar": {
       "skip_link": "تخطي إلى المحتوى",
@@ -506,11 +509,11 @@
       "pipeline_s5_detail_4": "تسليم النسخ النهائية المعتمدة بالعربية والإنجليزية والصينية",
       "work_title": "الأعمال المختارة",
       "work_subtitle": "جميع الأعمال أدناه مخرجة بدقة 1080p HD وهندسة صوتية بمعيار -14 LUFS. يمكنك التصفية حسب القطاع أو تبديل لغة الدبلجة مباشرة.",
-      "filter_all": "جميع الأعمال (17)",
+      "filter_all": "جميع الأعمال (18)",
       "filter_realestate": "العقارات والإعلانات التجارية (٥)",
       "filter_cinema": "الدراما والسينما (٢)",
       "filter_docs": "الوثائقيات والسلاسل (٣)",
-      "filter_reels": "فيديوهات طولية 9:16 (7)",
+      "filter_reels": "فيديوهات طولية 9:16 (8)",
       "hawk_badge": "العمل الدرامي الرئيسي · ثلاثي اللغات",
       "hawk_lang_label": "جرّب تبديل لغة الدبلجة فوراً:",
       "hawk_lang_ar": "العربية الفصحى",
@@ -640,7 +643,10 @@
       "work_hawk04zh_desc": "مقطع تشويقي سينمائي طولي مدته 34 ثانية بدبلجة درامية صينية/تايوانية متزامنة الشفاه وصوت إذاعي -14 LUFS.",
       "work_hawk03zh_tag": "تشويقة تاريخية 9:16 · دبلجة تايوانية/صينية",
       "work_hawk03zh_title": "صقر قريش الحلقة 3 — تشويقة درامية طولية (بالصينية التقليدية)",
-      "work_hawk03zh_desc": "تشويقة دراما تاريخية سريعة الإيقاع بمقاس 9:16 موجهة للجمهور الناطق بالصينية التقليدية مع ثبات الشخصيات 4K."
+      "work_hawk03zh_desc": "تشويقة دراما تاريخية سريعة الإيقاع بمقاس 9:16 موجهة للجمهور الناطق بالصينية التقليدية مع ثبات الشخصيات 4K.",
+      "contact_line_btn": "تواصل عبر LINE",
+      "site_page_title": "عبدالله ماهر — مخرج أفلام بالذكاء الاصطناعي واستوديو TSC",
+      "about_page_title": "من أنا والخبرات والخدمات — عبدالله ماهر (TSC Studio)"
     },
     "zh-TW": {
       "skip_link": "跳至主要內容",
@@ -774,11 +780,11 @@
       "pipeline_s5_detail_4": "同步交付阿、英、繁中三語高畫質母帶",
       "work_title": "精選作品集",
       "work_subtitle": "以下作品皆以 1080p HD 與 -14 LUFS 廣播級音質精製交付。可依領域篩選，或即時切換三語配音。",
-      "filter_all": "全部作品 (17)",
+      "filter_all": "全部作品 (18)",
       "filter_realestate": "房地產與商業廣告 (5)",
       "filter_cinema": "歷史劇與電影特效 (2)",
       "filter_docs": "紀錄片與敘事系列 (3)",
-      "filter_reels": "9:16 直式短影音 (7)",
+      "filter_reels": "9:16 直式短影音 (8)",
       "hawk_badge": "旗艦三語歷史劇集",
       "hawk_lang_label": "即時切換三語配音版本：",
       "hawk_lang_ar": "العربية 原聲",
@@ -908,7 +914,10 @@
       "work_hawk04zh_desc": "專為手機高留存率剪輯的 34 秒歷史劇情直式預告，結合情緒張力十足的中文配音、24fps 對嘴與 -14 LUFS 電影級音效。",
       "work_hawk03zh_tag": "9:16 歷史劇情短片 · 繁體中文配音",
       "work_hawk03zh_title": "《古萊什之鷹》EP03 — 直式劇情搶先看（繁體中文配音）",
-      "work_hawk03zh_desc": "節奏明快的 9:16 歷史劇情短影音，維持 4K 角色與服裝鎖定，打造沉浸式直式觀影體驗。"
+      "work_hawk03zh_desc": "節奏明快的 9:16 歷史劇情短影音，維持 4K 角色與服裝鎖定，打造沉浸式直式觀影體驗。",
+      "contact_line_btn": "加入 LINE 洽詢",
+      "site_page_title": "Abdalla Maher — AI 商業影視導演與多媒體製作工作室（TSC Studio）",
+      "about_page_title": "關於我、經歷與服務方案 — Abdalla Maher（TSC Studio）"
     }
   }
 }
