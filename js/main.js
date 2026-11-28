@@ -42,6 +42,10 @@
       dubbing: {
         subject: 'Trilingual Dubbing & 24fps Lip-Sync Inquiry — TSC Studio',
         body: 'Hello Abdalla,\n\nWe need native-grade localization and 24fps lip-sync dubbing (AR / EN / ZH-TW).\n\nFootage Duration & Languages:\n'
+      },
+      hotel: {
+        subject: 'Hotel / Tourism Video Localization Inquiry — TSC Studio',
+        body: 'Hello Abdalla,\n\nWe would like our hotel / tourism promo video in more languages (voiceover + subtitles).\n\nHotel name, video length & target languages:\n'
       }
     },
     ar: {
@@ -61,6 +65,10 @@
       dubbing: {
         subject: 'طلب دبلجة تمثيلية وتطابق شفاه 24fps — استوديو TSC',
         body: 'مرحباً عبدالله،\n\nنحتاج إلى دبلجة احترافية مع مطابقة حركة الشفاه (عربي / إنجليزي / صيني).\n\nمدة الفيديو واللغات المطلوبة:\n'
+      },
+      hotel: {
+        subject: 'طلب توطين فيديو فندق أو منشأة سياحية — استوديو TSC',
+        body: 'مرحباً عبدالله،\n\nنرغب في نسخ بلغات أخرى من الفيديو الترويجي لفندقنا / منشأتنا السياحية (تعليق صوتي + ترجمة).\n\nاسم الفندق ومدة الفيديو واللغات المطلوبة:\n'
       }
     },
     'zh-TW': {
@@ -80,6 +88,10 @@
       dubbing: {
         subject: '三語戲劇配音與 24fps 對嘴修復洽談 — TSC Studio',
         body: 'Abdalla 您好，\n\n我們需要跨語系配音與 24fps 零誤差唇形同步服務（阿 / 英 / 繁中）。\n\n影片長度與目標語言：\n'
+      },
+      hotel: {
+        subject: '飯店 / 觀光影片多語化洽詢 — TSC Studio',
+        body: 'Abdalla 您好，\n\n我們希望將飯店／觀光宣傳影片製作成多語版本（配音＋字幕）。\n\n飯店名稱、影片長度與目標語言：\n'
       }
     }
   };

@@ -2001,6 +2001,26 @@ html[dir="rtl"] .contact-scope-label {
   font-size: var(--fs-body-sm);
 }
 
+.service-card--wide {
+  grid-column: 1 / -1;
+  border-color: var(--c-gold-border);
+  background: linear-gradient(135deg, var(--c-gold-dim), var(--c-bg-card) 60%);
+}
+
+.service-badge {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--c-gold-dim);
+  border: 1px solid var(--c-gold-border);
+  color: var(--c-gold);
+  font-family: var(--f-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: var(--ls-wider);
+}
+
 /* ===================== RESPONSIVE ===================== */
 @media (max-width: 1180px) {
   .services-grid {
