@@ -2125,3 +2125,9 @@ html[dir="rtl"] .contact-scope-label {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Legal pages (privacy policy) */
+.legal-page {
+  max-width: 820px;
+  padding: 96px 24px 64px;
+}
